@@ -8,6 +8,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Both providers below are free and need no payment card. See the README next to this file. -->
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.10.0" />
     <PackageReference Include="OllamaSharp" Version="5.4.30" />
   </ItemGroup>
